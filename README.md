@@ -7,7 +7,7 @@
 
 WonderList is a full-stack web application where users can discover, list and review vacation properties. It is built with **Node.js, Express, MongoDB and EJS** and follows the **MVC** pattern.
 
-🔗 **Live demo:** [_add your deployed link here_](https://wonderlist-uri6.onrender.com/listings)
+🔗 **Live demo:** [_live_link](https://wonderlist-uri6.onrender.com/listings)
 📸 **Screenshots** 
 
 ### Home Page
