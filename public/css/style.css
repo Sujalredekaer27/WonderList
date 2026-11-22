@@ -1,118 +1,99 @@
 body{
-  font-family: "Plus Jakarta Sans", sans-serif !important;
-  display: flex;
-  flex-direction: column;
-  min-height: 100vh;
+font-family: "Plus Jakarta Sans", sans-serif !important;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+padding-top:70px;
 }
 
 .container{
-    flex: 1;
+flex:1;
 }
 
 /* Navbar */
+
 .navbar{
-    height: 5rem;
-    background-color: rgb(251, 253, 254);
+background:white;
+border-bottom:1px solid #ddd;
+padding:10px 0;
 }
 
 .fa-compass{
-    color: #fe424d;
-    font-size: 2rem;
+color:#fe424d;
+font-size:2rem;
 }
+
+/* Nav Links */
 
 .nav-link{
-    color: #222222 !important;
+color:#222 !important;
 }
 
-/* Footer */
-.f-info-links a {
-    text-decoration: none;
-    color: #222222;
+/* Search */
+
+.search-form{
+display:flex;
+gap:10px;
+margin-left:auto;
 }
 
-.f-info-links a:hover{
-    text-decoration: underline;
-    color: rgb(44, 97, 220);
+.search-input{
+border-radius:25px;
+padding:0.5rem 1.5rem;
 }
 
-.f-info-links , .f-info-socials , .f-info-brand{
-    width: 100%;
-    display: flex;
-    align-items: center;
-    justify-content: center;
+.search-btn{
+background:#fe424d;
+color:white;
+border-radius:25px;
+padding:0.4rem 1rem;
+border:none;
 }
 
-.f-info-socials i{
-    font-size: 1.2rem;
-    margin-right: 0.6rem;
+.search-btn:hover{
+background:#e63b45;
+color:white;
 }
 
-.f-info{
-    display: flex;
-    height: 8rem;
-    background-color: #ebebeb;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: space-evenly;
-    text-align: center;
+/* Filters */
+
+#filters{
+display:flex;
+align-items:center;
+padding:0.5rem 1rem;
+background:white;
+position:sticky;
+top:70px;
+z-index:10;
 }
 
-/* card */
-.listing-card {
-    border: none !important;
-    margin-bottom: 2rem;
+/* MOBILE */
+
+@media (max-width:768px){
+
+body{
+padding-top:90px;
 }
 
-.card-img-top{
-    border-radius: 1rem !important;
-    width: 100% !important;
-    object-fit: cover !important;
+.search-form{
+flex-direction:column;
+margin-top:10px;
 }
 
-.card-body{
-    padding: 0 !important;
+.search-input{
+width:100%;
 }
 
-.card-text{
-    font-weight: 400 !important;
+.search-btn{
+width:100%;
 }
 
-.listing-link{
-    text-decoration: none;
+.navbar-nav{
+margin-top:10px;
 }
 
-/* Card Effect */
-.card-img-overlay{
-    opacity: 0;
+#filters{
+top:180px;
 }
 
-.card-img-overlay:hover{
-    opacity: 0.2;
-    background-color: aliceblue;
-}
-
-/* New Page */
-.add-btn{
-    background-color: #fe424d !important;
-    border: none !important;
-}
-
-/* Show Page */
-.show-image{
-    height: 60vh !important;
-}
-
-.btns{
-    display: flex;
-}
-
-.show-card{
-    padding-left: 0;
-    padding-right: 0;
-}
-
-/* Map */
-#map{
-    height: 100px;
-    width: 80vh;
 }
