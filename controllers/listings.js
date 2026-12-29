@@ -51,16 +51,11 @@ module.exports.renderEditForm = async (req,res) => {
 };
 
 module.exports.updateListing = async (req,res) => {
-    if(!req.body.listing) {
-        throw new ExpressError(400,"Enter a valid data for listing")
-    }
     let {id} = req.params;
-    await Listing.findByIdAndUpdate(id,{...req.body.listing});
-    if(typeof req.file !== "undefined") {
-        let url = req.file.path;
-        let filename = req.file.filename;
-        Listing.image = {url,filename};
-        await Listing.save();
+    let listing = await Listing.findByIdAndUpdate(id,{...req.body.listing});
+    if(req.file) {
+        listing.image = {url: req.file.path, filename: req.file.filename};
+        await listing.save();
     }
     req.flash("success","listing is updated successfully!");
     res.redirect(`/listings/${id}`);

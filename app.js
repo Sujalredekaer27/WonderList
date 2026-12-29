@@ -85,15 +85,6 @@ app.use((req,res,next)=>{
     next();
 })
 
-app.get("/demouser", async(req,res) => {
-    let fakeUser = new User({
-        email: "student@gmail.com",
-        username: "student"
-    });
-    let registeredUser = await User.register(fakeUser,"student");
-    res.send(registeredUser);
-})
-
 app.use("/listings",listingsRouter);
 app.use("/listings/:id/reviews",reviewsRouter);
 app.use("/",userRouter);
