@@ -96,4 +96,34 @@ margin-top:10px;
 top:180px;
 }
 
+/* Footer */
+
+.f-info{
+display:flex;
+flex-direction:column;
+align-items:center;
+gap:1rem;
+margin-top:2rem;
+padding:0.5rem 0;
+background:#ebebeb;
+}
+
+.f-info-socials{
+display:flex;
+gap:1rem;
+font-size:1.2rem;
+}
+
+.f-info-links{
+display:flex;
+gap:0.75rem;
+}
+
+.f-info-links a{
+color:#222;
+text-decoration:none;
+}
+
+.f-info-links a:hover{
+text-decoration:underline;
 }
